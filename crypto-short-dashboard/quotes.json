@@ -1,52 +1,52 @@
 {
-  "generatedAt": 1798336831013,
+  "generatedAt": 1798360940916,
   "quotes": {
     "BTC": {
-      "price": 49286.5,
+      "price": 49778.5,
       "src": "Hyperliquid BTC 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "ETH": {
-      "price": 1580.35,
+      "price": 1597.35,
       "src": "Hyperliquid ETH 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "SOL": {
-      "price": 59.8065,
+      "price": 60.5145,
       "src": "Hyperliquid SOL 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "OP": {
-      "price": 0.06346,
+      "price": 0.06386,
       "src": "Hyperliquid OP 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "XRP": {
-      "price": 0.802565,
+      "price": 0.807935,
       "src": "Hyperliquid XRP 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "HYPE": {
-      "price": 69.1985,
+      "price": 69.2075,
       "src": "Hyperliquid HYPE 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "ZEC": {
-      "price": 802.115,
+      "price": 814.065,
       "src": "Hyperliquid ZEC 中间价",
-      "at": 1798336828675,
+      "at": 1798360940916,
       "kind": "perp"
     },
     "SPCX": {
-      "price": 154.93,
+      "price": 155.405,
       "src": "Hyperliquid xyz:SPCX 中间价",
-      "at": 1798336828675,
+      "at": 1798360940836,
       "kind": "perp"
     }
   }
